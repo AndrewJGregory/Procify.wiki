@@ -1,2 +1,2 @@
 ## SessionForm
-image::https://imgur.com/VpffCfT[SessionForm]
+image::https://imgur.com/VpffCfT.png[SessionForm]
