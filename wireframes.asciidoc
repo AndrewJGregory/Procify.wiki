@@ -2,7 +2,7 @@
 image::https://imgur.com/VpffCfT.png[SessionForm]
 
 ## Dashboard
-image::https://imgur.com/a/aMWu5.png[Dashboard]
+image::https://imgur.com/a/aMWu5.jpg[Dashboard]
 
 ## Search Page
-image::https://imgur.com/a/Ws5Lq.png[SearchPage]
+image::https://imgur.com/a/Ws5Lq.jpg[SearchPage]
