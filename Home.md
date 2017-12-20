@@ -1,8 +1,8 @@
-Welcome to the Gregify wiki!
+Welcome to the Procify wiki!
 
-# Gregify Proposal
+# Procify Proposal
 
-[Gregify Heroku]()
+[Procify Heroku]()
 
 + [MVP list](mvp-list)
 + [Schema](schema)
