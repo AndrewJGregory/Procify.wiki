@@ -1,2 +1,8 @@
 ## SessionForm
 image::https://imgur.com/VpffCfT.png[SessionForm]
+
+## Dashboard
+image::https://imgur.com/a/aMWu5[Dashboard]
+
+## Search Page
+image::https://imgur.com/a/Ws5Lq[SearchPage]
