@@ -76,9 +76,9 @@
   },
 
   errors: {
-    login: ["Incorrect username/password combination"],
-    songForm: ["Song title cannot be blank"],
-    playlistForm: ['Playlist title cannot be blank'],
+    sessionErrors: ["Incorrect username/password combination"],
+    songErrors: ["Song title cannot be blank"],
+    playlistErrors: ['Playlist title cannot be blank'],
   },
 
   session: {
