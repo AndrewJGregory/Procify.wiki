@@ -88,7 +88,11 @@
 
   playingSong {
     song_id: 123,
-  }
+  },
+
+  queue {
+    song_ids: [5, 15, 22, 10],
+  },
 }
 
 ```
