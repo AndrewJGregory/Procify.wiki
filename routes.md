@@ -6,6 +6,7 @@
 * `/dashboard` - home page (displaying playlists, friend list, song list - see wireframes)
 * `/users/:userId` - user profile
 * `/users/:id/playlists/new` - create new playlist
+* `/users/:userId/playlists/:playlistId` - specific playlist by user
 * `/users/:id/songs/new` - upload new song
 * `/albums/:albumId` - includes all songs on that album
 * `/songs/:songId` - includes author info
@@ -26,6 +27,6 @@
 ### `playlists`
 * `POST /api/playlists/` - create new playlist
 * `DELETE /api/playlists/:id` - remove playlist
-* `GET /api/playlists/:id` - returns playlist
+* `GET /api/playlists/:id` - returns playlist with all songs
 * `PATCH /api/playlists/:id` - edit playlist info: will need to send songId in params
-* `GET /api/playlists` - get all songs on playlist
+* `GET /api/playlists` - get all playlists (to populate dashboard with sample playlists)
