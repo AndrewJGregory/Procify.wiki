@@ -30,3 +30,7 @@
 * `GET /api/playlists/:id` - returns playlist with all songs
 * `PATCH /api/playlists/:id` - edit playlist info: will need to send songId in params
 * `GET /api/playlists` - get all playlists (to populate dashboard with sample playlists)
+
+### `albums`
+* `GET /api/albums` - get all album names to populate the new song form
+* `GET /api/albums/:id` - all songs on that album
