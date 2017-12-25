@@ -8,28 +8,27 @@ Root
 
 ## Session
 `SessionFormContainer` + `SessionForm`
-State: errors.login
 
 ## Dashboard
-`PlaylistList` + `PlaylistListItem`, state: users[:id] (to find playlists for specific user), playlists[:title]
-<br></br>
+`PlaylistList` + `PlaylistListItem`, 
 `MainContent`
 <br></br>
-`UserList` + `UserListItem`, state: users
+`UserList` + `UserListItem`
 <br></br>
-`SongList` + `SongListItem`, state: songs
+`SongList` + `SongListItem`
 <br></br>
-`SearchForm` + `SearchPage`, state: users, songs, artists, playlists
+`SearchForm` + `SearchPage`
 <br></br>
-`PlayingSong`, state: songs
+`PlayingSong`
 <br></br>
 
 ## Search Page
-`SongList` + `SongListItem`, state: songs that match searchTerm
+`SongList` + `SongListItem`
 <br></br>
-`ArtistList` + `ArtistListItem`, state: artists that match searchTerm
+`ArtistList` + `ArtistListItem`
 <br></br>
-`UserList` + `UserListItem`, state: users that match searchTerm
+`UserList` + `UserListItem`
 <br></br>
-`PlaylistList` + PlaylistListItem`, state: playlists that match searchTerm
+`PlaylistList` + `PlaylistListItem`
 <br></br>
+`AlbumList` + `AlbumListItem`
