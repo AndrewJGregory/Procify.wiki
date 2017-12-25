@@ -11,7 +11,6 @@ Root
 
 ## Dashboard
 `PlaylistList` + `PlaylistListItem`
-`MainContent`
 <br></br>
 `UserList` + `UserListItem`
 <br></br>
