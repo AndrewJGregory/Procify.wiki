@@ -1,8 +1,8 @@
 ## Main
 image::https://imgur.com/g5bDCoT.png[Main]
 
-## SessionForm
-image::https://imgur.com/a/45Xiq.png[SessionForm]
+## Session Form
+image::http://res.cloudinary.com/procify/image/upload/v1514231317/sessionForm_vrolvh.png[SessionForm]
 
 ## Dashboard
 image::https://i.imgur.com/nnr6RfQ.png.jpg[Dashboard]
