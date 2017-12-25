@@ -1,5 +1,5 @@
 ## Main
-image::https://imgur.com/g5bDCoT.png[Main]
+image::http://res.cloudinary.com/procify/image/upload/v1514232947/wireframes/main.png[Main]
 
 ## Session Form
 image::http://res.cloudinary.com/procify/image/upload/v1514231317/sessionForm_vrolvh.png[SessionForm]
