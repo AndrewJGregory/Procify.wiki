@@ -1,33 +1,33 @@
 # React Component Hierarchy
 ## Functional Component Hierarchy
 Root
-<ul>
-<li>App</li>
-<li>MainPage</li>
-</ul>
+  * App
+  * MainPage
 
 ## Session
 `SessionFormContainer` + `SessionForm`
 
 ## Dashboard
+`MainContent`
+<br/>
 `PlaylistList` + `PlaylistListItem`
-<br></br>
+<br/>
 `UserList` + `UserListItem`
-<br></br>
+<br/>
 `SongList` + `SongListItem`
-<br></br>
+<br/>
 `SearchForm` + `SearchPage`
-<br></br>
+<br/>
 `PlayingSong`
-<br></br>
+<br/>
 
 ## Search Page
 `SongList` + `SongListItem`
-<br></br>
+<br/>
 `ArtistList` + `ArtistListItem`
-<br></br>
+<br/>
 `UserList` + `UserListItem`
-<br></br>
+<br/>
 `PlaylistList` + `PlaylistListItem`
-<br></br>
+<br/>
 `AlbumList` + `AlbumListItem`
