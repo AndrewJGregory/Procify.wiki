@@ -1,7 +1,7 @@
 # Procify Routes
 
 ## Frontend Routes
-* `/` - main, has login, signup, guest demo buttons
+* `/` - landing page: login, signup, guest demo buttons
 * `/login`
 * `/signup`
 * `/dashboard` - home page (displaying playlists, friend list, song list - see wireframes)
