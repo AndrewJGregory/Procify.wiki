@@ -1,6 +1,7 @@
 # Procify Routes
 
 ## Frontend Routes
+* `/` - main, has login, signup, guest demo buttons
 * `/login`
 * `/signup`
 * `/dashboard` - home page (displaying playlists, friend list, song list - see wireframes)
@@ -18,10 +19,7 @@
 * `POST /api/users` - sign up
 
 ### `songs`
-* `POST /api/songs/` - create new song
-* `DELETE /api/songs/:id` - remove song
 * `GET /api/songs/:id` - returns song
-* `PATCH /api/songs/:id` - edit song info
 * `GET /api/songs` - get song info
 
 ### `playlists`
