@@ -1,3 +1,6 @@
+## Main
+image::https://imgur.com/g5bDCoT.png[Main]
+
 ## SessionForm
 image::https://imgur.com/VpffCfT.png[SessionForm]
 
