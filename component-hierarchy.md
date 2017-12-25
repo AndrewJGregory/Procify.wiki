@@ -10,7 +10,7 @@ Root
 `SessionFormContainer` + `SessionForm`
 
 ## Dashboard
-`PlaylistList` + `PlaylistListItem`, 
+`PlaylistList` + `PlaylistListItem`
 `MainContent`
 <br></br>
 `UserList` + `UserListItem`
