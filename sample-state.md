@@ -60,10 +60,6 @@
   playingSong {
     songId: 123,
   },
-
-  queue {
-    songIds: [5, 15, 22, 10],
-  },
 }
 
 ```
