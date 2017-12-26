@@ -3,35 +3,6 @@
 {
   entities: {
 
-    songs: {
-      1: {
-        id: 1,
-        title: "44 bars",
-        artistIds: [11],
-        albumId: 12,
-        userId: 3,
-        length: '3:56',
-      },
-
-      2: {
-        id: 2,
-        title: "rockstar",
-        artistIds: [44, 2],
-        albumId: null,
-        userId: 5,
-        length: '3:38',
-      },
-
-      3: {
-        id: 3,
-        title: "juicy",
-        artistIds: [502, 1, 222],
-        albumId: 3,
-        userId: 14,
-        length: '2:34',
-      },
-    },
-
     playlists: {
       11: {
         id: 11,
