@@ -5,29 +5,18 @@ Root
   * MainPage
 
 ## Session
-`SessionFormContainer` + `SessionForm`
+  * `MainPage`
+  * `SessionFormContainer` + `SessionForm`
 
 ## Dashboard
-`MainContent`
-<br/>
-`PlaylistList` + `PlaylistListItem`
-<br/>
-`UserList` + `UserListItem`
-<br/>
-`SongList` + `SongListItem`
-<br/>
-`SearchForm` + `SearchPage`
-<br/>
-`PlayingSong`
-<br/>
+  * `MainPage`
+  * `InnerContent`
+  * `Sidebar` 
+  * `PlayingSong`
 
 ## Search Page
-`SongList` + `SongListItem`
-<br/>
-`ArtistList` + `ArtistListItem`
-<br/>
-`UserList` + `UserListItem`
-<br/>
-`PlaylistList` + `PlaylistListItem`
-<br/>
-`AlbumList` + `AlbumListItem`
+  * `MainPage`
+  * `SongList` + `SongListItem`
+  * `ArtistList` + `ArtistListItem`
+  * `PlaylistList` + `PlaylistListItem`
+  * `AlbumList` + `AlbumListItem`
