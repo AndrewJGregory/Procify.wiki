@@ -4,7 +4,7 @@ Welcome to the Procify wiki!
 
 [Procify Heroku]()
 
-+ [MVP list](mvp-list)
++ [MVP List](mvp-list)
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
