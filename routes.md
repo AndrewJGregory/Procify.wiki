@@ -8,7 +8,6 @@
 * `/users/:userId` - user profile
 * `/users/:id/playlists/new` - create new playlist
 * `/users/:userId/playlists/:playlistId` - specific playlist by user
-* `/users/:id/songs/new` - upload new song
 * `/albums/:albumId` - includes all songs on that album
 * `/songs/:songId` - includes author info
 * `/artists/:artistId` - includes all songs and albums by artist
