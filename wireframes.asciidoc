@@ -7,6 +7,7 @@ image::http://res.cloudinary.com/procify/image/upload/v1514231317/sessionForm_vr
 ## Dashboard
 image::http://res.cloudinary.com/procify/image/upload/v1514345538/dashboard_u6ryfj.png[Dashboard]
   * `PlayingSong` and `Sidebar` will *always* be displayed, only `InnerContent` will change depending on what is clicked.
+  * `Sidebar` is slightly transparent.
   * `InnerContent` will change as follows:
   ** Clicking on Search will route to `/search/recent`
   ** Clicking on Home will route to `/browse/featured`
