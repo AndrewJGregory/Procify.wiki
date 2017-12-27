@@ -18,6 +18,10 @@
 * `/songs/:songId` - includes author info
 * `/artists/:artistId` - includes all songs and albums by artist
 * `/search/results/:searchTerm` - displays artists, albums, songs, playlists matching searchTerm
+* `/search/playlists/:searchTerm` - displays playlists matching :searchTerm
+* `/search/songs/:searchTerm` - displays songs matching :searchTerm
+* `/search/albums/:searchTerm` - displays albums matching :searchTerm
+* `/search/artists/:searchTerm` - displays artists matching :searchTerm
 
 ## API Endpoints
 ### `users`
