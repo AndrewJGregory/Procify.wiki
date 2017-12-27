@@ -5,7 +5,4 @@ image::http://res.cloudinary.com/procify/image/upload/v1514232947/wireframes/mai
 image::http://res.cloudinary.com/procify/image/upload/v1514231317/sessionForm_vrolvh.png[SessionForm]
 
 ## Dashboard
-image::https://i.imgur.com/nnr6RfQ.png.jpg[Dashboard]
-
-## Search Page
-image::https://i.imgur.com/qYu5Vfj.png[SearchPage]
+image::http://res.cloudinary.com/procify/image/upload/v1514343435/dashboard_gs2txw.png[Dashboard]
