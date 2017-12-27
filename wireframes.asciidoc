@@ -15,7 +15,7 @@ image::http://res.cloudinary.com/procify/image/upload/v1514345538/dashboard_u6ry
   ** Clicking on the title of a playlist will route to `/user/:userId/playlist/:playlistId`
 
 ## Search
-image::http://res.cloudinary.com/procify/image/upload/v1514350052/search_sxvwcx.png[Search]
+image::http://res.cloudinary.com/procify/image/upload/v1514399772/search_ffahfq.png[Search]
   * When searching, Top Results is displayed by default. This link is `/search/results/:searchTerm`.
   * Five songs are displayed, only two are shown for simplicity
   * Artist name, album name, user name, are all `Link` s to the respective show page
