@@ -4,13 +4,21 @@
 * `/` - landing page: login, signup, guest demo buttons
 * `/login`
 * `/signup`
-* `/dashboard` - home page (displaying playlists, friend list, song list - see wireframes)
-* `/users/:userId` - user profile
+* `/browse/featured`
+* `/browse/genres`
+* `/browse/newreleases`
+* `/collection/playlists`
+* `/collection/songs`
+* `/collection/artists`
+* `/collection/albums`
+* `/users/:id` - shows all public playlists by user
 * `/users/:id/playlists/new` - create new playlist
 * `/users/:userId/playlists/:playlistId` - specific playlist by user
 * `/albums/:albumId` - includes all songs on that album
 * `/songs/:songId` - includes author info
 * `/artists/:artistId` - includes all songs and albums by artist
+* `/search/recent` - when :searchTerm is empty
+* `/search/results/:searchTerm` - displays artists, albums, songs, playlists matching searchTerm
 
 ## API Endpoints
 ### `users`
