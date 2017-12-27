@@ -6,5 +6,5 @@ image::http://res.cloudinary.com/procify/image/upload/v1514231317/sessionForm_vr
 
 ## Dashboard
 image::http://res.cloudinary.com/procify/image/upload/v1514343435/dashboard_gs2txw.png[Dashboard]
-  * Typing anything into `Search` will change the route, which will change InnerContent.
-  * PlayingSong and Sidebar will *always* be displayed, only InnerContent will change depending on what is clicked.
+  * Clicking on Search will route to `/search/recent`, which will change `InnerContent`.
+  * `PlayingSong` and `Sidebar` will *always* be displayed, only `InnerContent` will change depending on what is clicked.
