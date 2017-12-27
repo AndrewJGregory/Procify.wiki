@@ -17,7 +17,6 @@
 * `/albums/:albumId` - includes all songs on that album
 * `/songs/:songId` - includes author info
 * `/artists/:artistId` - includes all songs and albums by artist
-* `/search/recent` - when :searchTerm is empty
 * `/search/results/:searchTerm` - displays artists, albums, songs, playlists matching searchTerm
 
 ## API Endpoints
