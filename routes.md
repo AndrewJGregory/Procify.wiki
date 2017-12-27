@@ -8,7 +8,7 @@
   * `/featured`
   * `/genres`
   * `/newreleases`
-* `/collection`
+* `/collection` - for the `currentUser`:
   * `/playlists`
   * `/songs`
   * `/artists`
