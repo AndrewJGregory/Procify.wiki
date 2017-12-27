@@ -4,24 +4,28 @@
 * `/` - landing page: login, signup, guest demo buttons
 * `/login`
 * `/signup`
-* `/browse/featured`
-* `/browse/genres`
-* `/browse/newreleases`
-* `/collection/playlists`
-* `/collection/songs`
-* `/collection/artists`
-* `/collection/albums`
+* `/browse`
+  * `/featured`
+  * `/genres`
+  * `/newreleases`
+* `/collection`
+  * `/playlists`
+  * `/songs`
+  * `/artists`
+  * `/albums`
+* `/search`
+  * `/results/:searchTerm` - displays artists, albums, songs, playlists matching searchTerm
+  * `/playlists/:searchTerm` - displays playlists matching :searchTerm
+  * `/songs/:searchTerm` - displays songs matching :searchTerm
+  * `/albums/:searchTerm` - displays albums matching :searchTerm
+  * `/artists/:searchTerm` - displays artists matching :searchTerm
 * `/users/:id` - shows all public playlists by user
 * `/users/:id/playlists/new` - create new playlist
 * `/users/:userId/playlists/:playlistId` - specific playlist by user
 * `/albums/:albumId` - includes all songs on that album
 * `/songs/:songId` - includes author info
 * `/artists/:artistId` - includes all songs and albums by artist
-* `/search/results/:searchTerm` - displays artists, albums, songs, playlists matching searchTerm
-* `/search/playlists/:searchTerm` - displays playlists matching :searchTerm
-* `/search/songs/:searchTerm` - displays songs matching :searchTerm
-* `/search/albums/:searchTerm` - displays albums matching :searchTerm
-* `/search/artists/:searchTerm` - displays artists matching :searchTerm
+
 
 ## API Endpoints
 ### `users`
