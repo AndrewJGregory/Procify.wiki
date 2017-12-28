@@ -73,6 +73,7 @@
 
   ui: {
     loading: true/false,
+    playingSongId: 123,
   },
 
   errors: {
@@ -86,10 +87,6 @@
       username: "block_my_proc",
       followedPlaylistIds: [53, 12]
     },
-  },
-
-  playingSong {
-    songId: 123,
   },
 }
 
