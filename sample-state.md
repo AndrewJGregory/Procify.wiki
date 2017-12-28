@@ -85,6 +85,7 @@
     currentUser: {
       id: 412,
       username: "block_my_proc",
+      followedPlaylistIds: [53, 12]
     },
   },
 
