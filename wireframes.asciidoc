@@ -15,7 +15,7 @@ image::http://res.cloudinary.com/procify/image/upload/v1514437052/dashboard_i0r3
   ** Clicking on the title of a playlist will route to `/user/:userId/playlist/:playlistId`
 
 ## `Search`
-image::http://res.cloudinary.com/procify/image/upload/v1514439373/search_juchoy.png[Search]
+image::http://res.cloudinary.com/procify/image/upload/v1514439696/search_w5kua8.png[Search]
   * *Colors are solely displayed for easy discernment between components. They have no other purpose.*
   * When searching, Top Results is displayed by default. This link is `/search/results/:searchTerm`.
   * Five songs are displayed, only two are shown for simplicity.
