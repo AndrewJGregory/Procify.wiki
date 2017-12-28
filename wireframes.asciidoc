@@ -38,3 +38,7 @@ image::http://res.cloudinary.com/procify/image/upload/v1514429252/collection_vbg
 ## `playlistForm`
 image::http://res.cloudinary.com/procify/image/upload/v1514430476/playlistForm_qfyh9u.png[playlistForm]
  * This is transparently overlaid on the current page, including the PlayingSong and Sidebar.
+
+## `addToPlaylistForm`
+image::http://res.cloudinary.com/procify/image/upload/v1514432404/addToPlaylistForm_qukevr.png[addToPlaylistForm]
+  * This is the component that is displayed when a user clicks on one of the three dots of a `SongListItem` and selects "Add to Playlist". This is also transparently overlaid on the current page, much like `playlistForm` is. All of the currentUser's playlists are displayed along with the total number of songs for each playlist. What this picture cannot capture is that if the create button is clicked, then `playlistForm` is displayed. When the new playlist is created, the song is automatically added to that new playlist and the user is shown that playlist's show page.
