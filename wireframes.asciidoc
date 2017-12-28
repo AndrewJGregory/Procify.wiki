@@ -1,7 +1,7 @@
 ## Main
 image::http://res.cloudinary.com/procify/image/upload/v1514232947/wireframes/main.png[Main]
 
-## Session Form
+## `sessionForm`
 image::http://res.cloudinary.com/procify/image/upload/v1514231317/sessionForm_vrolvh.png[SessionForm]
 
 ## Dashboard
@@ -34,3 +34,7 @@ image::http://res.cloudinary.com/procify/image/upload/v1514429252/collection_vbg
   * `Collection` is the current user's entire library of playlists(both created by the user and followed), songs, albums, and artists.
   * By default, `InnerCollection` will display every playlist that the user has created and followed.
   * The `CollectionNavBar` and New Playlist button will always be there when the user is at `/collection/*`. `InnerCollection` changes when the current URL changes, which is when the user clicks on any of the links in `CollectionNavBar`.
+
+## `playlistForm`
+image::http://res.cloudinary.com/procify/image/upload/v1514430476/playlistForm_qfyh9u.png[playlistForm]
+ * This is transparently overlaid on the current page.
