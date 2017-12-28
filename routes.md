@@ -21,7 +21,7 @@
   * `/artists/:searchTerm` - displays artists matching :searchTerm
 * `/users/:id` - shows all public playlists by user
 * `/users/:id/playlists/new` - create new playlist
-* `/users/:userId/playlists/:playlistId` - specific playlist by user
+* `/users/:userId/playlists/:playlistId` - specific playlist by user.
 * `/albums/:albumId` - includes all songs on that album
 * `/songs/:songId` - includes author info
 * `/artists/:artistId` - includes all songs and albums by artist
@@ -33,16 +33,16 @@
 * `POST /api/users` - sign up
 
 ### `songs`
-* `GET /api/songs/:id` - returns song
-* `GET /api/songs` - get song info
+* `GET /api/songs/:id` - song name, artist names, album name
 
 ### `playlists`
 * `POST /api/playlists/` - create new playlist
 * `DELETE /api/playlists/:id` - remove playlist
 * `GET /api/playlists/:id` - returns playlist with all songs
 * `PATCH /api/playlists/:id` - edit playlist info: will need to send songId in params
-* `GET /api/playlists` - get all playlists (to populate dashboard with sample playlists)
 
 ### `albums`
-* `GET /api/albums` - get all album names to populate the new song form
-* `GET /api/albums/:id` - all songs on that album
+* `GET /api/albums/:id` - all songs on that album (names and lengths), album img_url
+
+### `artists`
+* `GET /api/artists/:id` - Top five songs by this artist by popularity (can be random for now), along with album's titles, img_urls
