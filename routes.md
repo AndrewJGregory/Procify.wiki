@@ -38,11 +38,11 @@
 ### `playlists`
 * `POST /api/playlists/` - create new playlist
 * `DELETE /api/playlists/:id` - remove playlist
-* `GET /api/playlists/:id` - returns playlist with all songs
+* `GET /api/playlists/:id` - song names, lengths, artist names, album names
 * `PATCH /api/playlists/:id` - edit playlist info: will need to send songId in params
 
 ### `albums`
-* `GET /api/albums/:id` - all songs on that album (names and lengths), album img_url
+* `GET /api/albums/:id` - all songs on that album (names and lengths), album's img_url
 
 ### `artists`
 * `GET /api/artists/:id` - Top five songs by this artist by popularity (can be random for now), along with album's titles, img_urls
