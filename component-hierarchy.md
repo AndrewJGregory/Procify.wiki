@@ -14,11 +14,14 @@ Root
   * `Sidebar` 
   * `PlayingSong` + `PlayingSongContainer`
 
+## `InnerContent`
+  * One of the following:
+    * `albumShow`
+    * `artistShow`
+    * `Search`
+    * `Collection`
+
 ## `Search`
-  * `MainPage`
-  * `InnerContent`
-  * `Sidebar` 
-  * `PlayingSong` + `PlayingSongContainer`
   * `SongList` + `SongListItem`
   * `ArtistList` + `ArtistListItem`
   * `PlaylistList` + `PlaylistListItem`
@@ -34,10 +37,6 @@ Root
     * `AlbumList` + `AlbumListItem`
 
 ## `Collection`
-  * `MainPage`
-  * `InnerContent`
-  * `Sidebar` 
-  * `PlayingSong` + `PlayingSongContainer`
   * `CollectionNavBar`
   * `InnerCollection` + `InnerCollectionContainer`
 
