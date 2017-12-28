@@ -15,11 +15,11 @@ image::http://res.cloudinary.com/procify/image/upload/v1514437052/dashboard_i0r3
   ** Clicking on the title of a playlist will route to `/user/:userId/playlist/:playlistId`
 
 ## `Search`
-image::http://res.cloudinary.com/procify/image/upload/v1514438064/search_wjggdq.png[Search]
+image::http://res.cloudinary.com/procify/image/upload/v1514439373/search_juchoy.png[Search]
   * *Colors are solely displayed for easy discernment between components. They have no other purpose.*
   * When searching, Top Results is displayed by default. This link is `/search/results/:searchTerm`.
   * Five songs are displayed, only two are shown for simplicity.
-  * Artist name, album name, user name, are all `Link` s to the respective show page. This changes `InnerSearch`.
+  * Artist names, album name, user name, are all `Link` s to the respective show page. This changes `InnerSearch`. Artist names may be singular or multiple, depending on if only one artist produced that song or multiple artists. 
   * Each word in `SearchNavBar` `Link` s to its respective `/search/{word}/:searchTerm`.
   ** Examples: `/search/playlists/:searchTerm` , `/search/artists/:searchTerm` , etc. These routes are the respective subsections of the the Top Results page.
   * The three dots and the triangle on a `SongListItem` are always displayed when hovering over it, wherever a `SongListItem` is displayed. 
