@@ -18,6 +18,7 @@ Root
   * One of the following:
     * `albumShow`
     * `artistShow`
+    * `playlistShow`
     * `Search`
     * `Collection`
 
