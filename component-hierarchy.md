@@ -26,12 +26,27 @@ Root
   * `SearchNavBar`
   * `InnerSearch` + `InnerSearchContainer`
   
+## `InnerSearch`
+  * All or one of the following will be displayed depending on the URL:
+    * `SongList` + `SongListItem`
+    * `ArtistList` + `ArtistListItem`
+    * `PlaylistList` + `PlaylistListItem`
+    * `AlbumList` + `AlbumListItem`
+
 ## `Collection`
   * `MainPage`
   * `InnerContent`
   * `Sidebar` 
   * `PlayingSong` + `PlayingSongContainer`
   * `CollectionNavBar`
+  * `InnerCollection` + `InnerCollectionContainer`
+
+## `InnerCollection`
+  * One of the following will be displayed depending on the URL:
+    * `SongList` + `SongListItem`
+    * `ArtistList` + `ArtistListItem`
+    * `PlaylistList` + `PlaylistListItem`
+    * `AlbumList` + `AlbumListItem`
 
 ## Other
   * `playlistForm` + `playlistFormContainer`
