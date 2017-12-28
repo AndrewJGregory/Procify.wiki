@@ -12,27 +12,27 @@ Root
   * `MainPage`
   * `InnerContent`
   * `Sidebar` 
-  * `PlayingSong`
+  * `PlayingSong` + `PlayingSongContainer`
 
 ## `Search`
   * `MainPage`
   * `InnerContent`
   * `Sidebar` 
-  * `PlayingSong`
+  * `PlayingSong` + `PlayingSongContainer`
   * `SongList` + `SongListItem`
   * `ArtistList` + `ArtistListItem`
   * `PlaylistList` + `PlaylistListItem`
   * `AlbumList` + `AlbumListItem`
   * `SearchNavBar`
-  * `InnerSearch`
+  * `InnerSearch` + `InnerSearchContainer`
   
 ## `Collection`
   * `MainPage`
   * `InnerContent`
   * `Sidebar` 
-  * `PlayingSong`
+  * `PlayingSong` + `PlayingSongContainer`
   * `CollectionNavBar`
 
 ## Other
-  * `playlistForm`
-  * `addToPlaylistForm`
+  * `playlistForm` + `playlistFormContainer`
+  * `addToPlaylistForm` + `addToPlaylistFormContainer`
