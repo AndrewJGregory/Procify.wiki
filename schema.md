@@ -25,6 +25,7 @@
 | name | string | not null |
 | song_id | integer | not null, foreign key, indexed |
 | img_url | string | not null |
+| published_yr | integer | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
