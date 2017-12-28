@@ -15,26 +15,26 @@ image::http://res.cloudinary.com/procify/image/upload/v1514345538/dashboard_u6ry
   ** Clicking on the title of a playlist will route to `/user/:userId/playlist/:playlistId`
 
 ## `Search`
-image::http://res.cloudinary.com/procify/image/upload/v1514425955/search_zwspzr.png[Search]
+image::http://res.cloudinary.com/procify/image/upload/v1514431004/search_u8zonr.png[Search]
   * *Colors are solely displayed for easy discernment between components. They have no other purpose.*
   * When searching, Top Results is displayed by default. This link is `/search/results/:searchTerm`.
-  * Five songs are displayed, only two are shown for simplicity
+  * Five songs are displayed, only two are shown for simplicity.
   * Artist name, album name, user name, are all `Link` s to the respective show page. This changes `InnerSearch`.
-  * Each word in `SearchNavBar` `Link` s to its respective `/search/{word}/:searchTerm`
-  ** Examples: `/search/playlists/:searchTerm` , `/search/artists/:searchTerm` , etc. These routes are the respective subsections of the the Top Results page
-
+  * Each word in `SearchNavBar` `Link` s to its respective `/search/{word}/:searchTerm`.
+  ** Examples: `/search/playlists/:searchTerm` , `/search/artists/:searchTerm` , etc. These routes are the respective subsections of the the Top Results page.
+  * The three dots on a `SongListItem` is only displayed when hovering over a song. *These dots are always displayed on a `SongListItem`, wherever it is displayed.* When clicked, these three dots display a dropdown menu with two options: adding the song to a playlist ("Add to Playlist") or adding the song to Your Music ("Add to Your Music"). If the song is already added to Your Music (collection), then an option of "Remove from Your Music" is displayed along with "Add to Playlist".
 ## `InnerSearch` - Artists example
 image::http://res.cloudinary.com/procify/image/upload/v1514427459/searchArtists_c8vvda.png[InnerSearch - Artists]  
-  * This is what `/search/artists/:searchTerm` would look like. Note that this is rendered inside of `InnerSearch` and that this is exactly what was displayed in Top Results. 
-  * `/search/playlists/:searchTerm`, `/search/albums/:searchTerm`, `/search/songs/:searchTerm` will all look the same as they did in Top Results. 
-  * More than three artists/playlists/albums/songs will be displayed on the particular search show page, only three are displayed here for conciseness.
+  * This is what `/search/artists/:searchTerm` would look like. Note that this is rendered inside of `InnerSearch` and that this is exactly what was displayed in Top Results
+  * `/search/playlists/:searchTerm`, `/search/albums/:searchTerm`, `/search/songs/:searchTerm` will all look the same as they did in Top Results
+  * More than three artists/playlists/albums/songs will be displayed on the particular search show page, only three are displayed here for conciseness
 
 ## `Collection`
 image::http://res.cloudinary.com/procify/image/upload/v1514429252/collection_vbgglq.png[Collection]
-  * `Collection` is the current user's entire library of playlists(both created by the user and followed), songs, albums, and artists.
-  * By default, `InnerCollection` will display every playlist that the user has created and followed.
-  * The `CollectionNavBar` and New Playlist button will always be there when the user is at `/collection/*`. `InnerCollection` changes when the current URL changes, which is when the user clicks on any of the links in `CollectionNavBar`.
+  * `Collection` is the current user's entire library of playlists(both created by the user and followed), songs, albums, and artists
+  * By default, `InnerCollection` will display every playlist that the user has created and followed
+  * The `CollectionNavBar` and New Playlist button will always be there when the user is at `/collection/*` `InnerCollection` changes when the current URL changes, which is when the user clicks on any of the links in `CollectionNavBar`
 
 ## `playlistForm`
 image::http://res.cloudinary.com/procify/image/upload/v1514430476/playlistForm_qfyh9u.png[playlistForm]
- * This is transparently overlaid on the current page.
+ * This is transparently overlaid on the current page
