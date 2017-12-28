@@ -13,8 +13,8 @@
 | ------------- |---------------| -------|
 | id | integer | not null, primary key |
 | name | string | not null |
-| user_id | integer | not null, foreign key |
-| song_id | integer | not null, foreign key |
+| user_id | integer | not null, foreign key, indexed |
+| song_id | integer | not null, foreign key, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -23,7 +23,7 @@
 | ------------- |---------------| -------|
 | id | integer | not null, primary key |
 | name | string | not null |
-| song_id | integer | not null, foreign key |
+| song_id | integer | not null, foreign key, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -32,9 +32,9 @@
 | ------------- |---------------| -------|
 | id | integer | not null, primary key |
 | name | string | not null |
-| playlist_id | integer | not null, foreign key |
-| album_id | integer | not null, foreign key |
-| artist_id | integer | not null, foreign key |
+| playlist_id | integer | not null, foreign key, indexed |
+| album_id | integer | not null, foreign key, indexed |
+| artist_id | integer | not null, foreign key, indexed |
 | url | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -44,7 +44,7 @@
 | ------------- |---------------| -------|
 | id | integer | not null, primary key |
 | name | string | not null |
-| song_id | integer | not null, foreign key |
-| album_id | integer | not null, foreign key |
+| song_id | integer | not null, foreign key, indexed |
+| album_id | integer | not null, foreign key, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
