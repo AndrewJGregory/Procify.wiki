@@ -15,9 +15,10 @@ image::http://res.cloudinary.com/procify/image/upload/v1514345538/dashboard_u6ry
   ** Clicking on the title of a playlist will route to `/user/:userId/playlist/:playlistId`
 
 ## Search
-image::http://res.cloudinary.com/procify/image/upload/v1514399772/search_ffahfq.png[Search]
+image::http://res.cloudinary.com/procify/image/upload/v1514425955/search_zwspzr.png[Search]
+  * *Colors are solely displayed for easy discernment between components. They have no other purpose.*
   * When searching, Top Results is displayed by default. This link is `/search/results/:searchTerm`.
   * Five songs are displayed, only two are shown for simplicity
-  * Artist name, album name, user name, are all `Link` s to the respective show page
+  * Artist name, album name, user name, are all `Link` s to the respective show page. This changes `InnerSearch`.
   * Each word in `SearchNavBar` `Link` s to its respective `/search/{word}/:searchTerm`
   ** Examples: `/search/playlists/:searchTerm` , `/search/artists/:searchTerm` , etc. These routes are the respective subsections of the the Top Results page
