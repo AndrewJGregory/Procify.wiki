@@ -8,7 +8,7 @@
         id: 1,
         name: "44 bars",
         artistNames: ["Logic"],
-        albumName: "Bobby Tarantino",
+        albumId: 32,
         length: '3:56',
       },
 
@@ -16,7 +16,7 @@
         id: 2,
         name: "rockstar",
         artistNames: ["Post Malone", "21 Savage"],
-        albumName: "Beerbongs & Bentleys",
+        albumId: 11,
         length: '3:38',
       },
 
@@ -24,7 +24,7 @@
         id: 3,
         name: "juicy",
         artistNames: ["Biggie smalls"],
-        albumName: "Ready to die",
+        albumId: 10,
         length: '2:34',
       },
     },
