@@ -50,3 +50,5 @@
 | img_url | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+Images and song files will be hosted on Cloudinary.
