@@ -24,6 +24,7 @@
 | id | integer | not null, primary key |
 | name | string | not null |
 | song_id | integer | not null, foreign key, indexed |
+| img_url | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -46,5 +47,6 @@
 | name | string | not null |
 | song_id | integer | not null, foreign key, indexed |
 | album_id | integer | not null, foreign key, indexed |
+| img_url | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
