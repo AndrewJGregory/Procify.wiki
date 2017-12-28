@@ -81,7 +81,6 @@
   },
 
   session: {
-    id: 51,
     currentUser: {
       id: 412,
       username: "block_my_proc",
