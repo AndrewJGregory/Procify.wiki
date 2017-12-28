@@ -1,7 +1,7 @@
 ## Main
 image::http://res.cloudinary.com/procify/image/upload/v1514232947/wireframes/main.png[Main]
 
-## `sessionForm`
+## `SessionForm`
 image::http://res.cloudinary.com/procify/image/upload/v1514231317/sessionForm_vrolvh.png[SessionForm]
 
 ## Dashboard
@@ -39,21 +39,26 @@ image::http://res.cloudinary.com/procify/image/upload/v1514429252/collection_vbg
   * By default, `InnerCollection` will display every playlist that the user has created and followed.
   * The `CollectionNavBar` and New Playlist button will always be there when the user is at `/collection/*`. `InnerCollection` changes when the current URL changes, which is when the user clicks on any of the links in `CollectionNavBar`.
 
-## `playlistForm`
+## `PlaylistForm`
 image::http://res.cloudinary.com/procify/image/upload/v1514430476/playlistForm_qfyh9u.png[playlistForm]
  * This is transparently overlaid on the current page, including the PlayingSong and Sidebar.
 
-## `addToPlaylistForm`
+## `AddToPlaylistForm`
 image::http://res.cloudinary.com/procify/image/upload/v1514432404/addToPlaylistForm_qukevr.png[addToPlaylistForm]
   * This is the component that is displayed when a user clicks on one of the three dots of a `SongListItem` and selects "Add to Playlist". This is also transparently overlaid on the current page, much like `playlistForm` is. All of the currentUser's playlists are displayed along with the total number of songs for each playlist. What this picture cannot capture is that if the create button is clicked, then `playlistForm` is displayed. When the new playlist is created, the song is added to that new playlist.
 
-## `albumShow`
-image::http://res.cloudinary.com/procify/image/upload/v1514437717/albumShow_bzgxa6.png[albumShow]
+## `AlbumShow`
+image::http://res.cloudinary.com/procify/image/upload/v1514437717/albumShow_bzgxa6.png[AlbumShow]
   * Other artist name(s) are other artists that produced that particular song. There may be no other artists, so this may be blank if the author of the album was the only person to produce that song. 
 
 ## `PlaylistShow`
 image::http://res.cloudinary.com/procify/image/upload/v1514440507/playlistShow_ibp7jr.png[PlaylistShow]
 
+## `ArtistShow`
+image::http://res.cloudinary.com/procify/image/upload/v1514441428/artistShow_fypa4w.png[ArtistShow]
+  * Five songs and two albums are displayed by default, but there is an option to show more albums.
+
 ### General Notes
   * The difference between `Collection` and `Search` is that the former is everything the user has added to their collection (adding a song to a playlist adds the corresponding album and artist to the user's collection) while the latter is anything in the database that matches :searchTerm.
   * Songs do not have a show page, but artists, albums, and a user's playlist do have a show page.
+  * `SongList`, `PlaylistList`, `AlbumList`, `ArtistList`, and their respective item components are all functional. Only their props will change depending on what they have to display.
