@@ -22,8 +22,8 @@ Procify is a Spotify clone that allows users to listen to songs and create playl
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate this feature
 
-### 7. Following other users
-  * Users can see what their followed users last listened to
+### 7. Following playlists
+  * Users can follow other playlists, which will be added to their playlist collection
   * Sufficient styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate this feature
