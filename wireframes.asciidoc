@@ -51,6 +51,9 @@ image::http://res.cloudinary.com/procify/image/upload/v1514432404/addToPlaylistF
 image::http://res.cloudinary.com/procify/image/upload/v1514437717/albumShow_bzgxa6.png[albumShow]
   * Other artist name(s) are other artists that produced that particular song. There may be no other artists, so this may be blank if the author of the album was the only person to produce that song. 
 
+## `PlaylistShow`
+image::http://res.cloudinary.com/procify/image/upload/v1514440507/playlistShow_ibp7jr.png[PlaylistShow]
+
 ### General Notes
   * The difference between `Collection` and `Search` is that the former is everything the user has added to their collection (adding a song to a playlist adds the corresponding album and artist to the user's collection) while the latter is anything in the database that matches :searchTerm.
   * Songs do not have a show page, but artists, albums, and a user's playlist do have a show page.
